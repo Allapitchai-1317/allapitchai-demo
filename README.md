@@ -1,4 +1,4 @@
 # allapitchai-demo
 This is my first Git Repository.
 <br>
-Author - Allapitchai N
+Author - Allapitchai N (RUAS)
